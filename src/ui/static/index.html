@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bark log</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Bark log</h1>
+  <div id="status" aria-live="polite">loading...</div>
+</header>
+<nav id="tabs" aria-label="Episode lists"></nav>
+<main>
+  <section id="list" aria-label="Episodes"><ul id="eplist"></ul></section>
+  <section id="detail" aria-label="Episode"><p class="muted">Select an episode.</p></section>
+  <section id="dogs" hidden aria-label="Dogs"><div id="dogslist"></div></section>
+  <section id="history" hidden aria-label="History"><div id="historybox"></div></section>
+  <section id="stats" hidden aria-label="Statistics"><div id="statsbox"></div></section>
+  <section id="coverage" hidden aria-label="Coverage">
+    <label>Day <input type="date" id="covday"></label>
+    <div id="covstrips"></div>
+  </section>
+</main>
+<footer class="muted">
+  Keys: <kbd>Space</kbd> play/pause, <kbd>N</kbd> next detection, <kbd>C</kbd> confirm, <kbd>R</kbd> reject, <kbd>U</kbd> unsure, <kbd>J</kbd>/<kbd>K</kbd> next/previous episode.
+  Times come from this computer's clock; a tilde marks a time that is approximate.
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

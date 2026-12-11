@@ -1,0 +1,15 @@
+{
+  "name": "nuisance-bark-logger",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Dated barking-dog evidence log from a local RTSP/ONVIF camera with a microphone.",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.mjs\"",
+    "rbl": "node bin/rbl.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

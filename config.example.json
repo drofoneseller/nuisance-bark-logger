@@ -1,0 +1,13 @@
+{
+  "timezone": "America/Denver",
+  "sources": [
+    {
+      "id": "yard",
+      "kind": "rtsp",
+      "label": "Yard camera",
+      "url": "rtsp://192.0.2.10:554/live/0/MAIN",
+      "username": "admin",
+      "enabled": true
+    }
+  ]
+}

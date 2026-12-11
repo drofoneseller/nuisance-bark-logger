@@ -1,0 +1,11 @@
+node_modules/
+captures/
+.venv/
+models/
+*.wav
+*.flac
+*.log
+.DS_Store
+config.json
+__pycache__/
+.pytest_cache/

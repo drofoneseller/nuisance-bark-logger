@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Template for the per-user LaunchAgent that runs the logger daemon.
+  Do not install this file by hand: deploy/service.sh install fills in the paths of this machine
+  (the names wrapped in double underscores) and writes the result to ~/Library/LaunchAgents.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.barklogger.daemon</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>__NODE__</string>
+    <string>__REPO__/bin/rbl.mjs</string>
+    <string>daemon</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>__REPO__</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>RBL_HOME</key>
+    <string>__RBL_HOME__</string>
+    <key>PATH</key>
+    <string>__PATH__</string>
+  </dict>
+
+  <!-- Start at login, keep it running, and restart it if it exits. -->
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+
+  <!-- Wait at least 60 s between starts, so a crash loop cannot spin the CPU. -->
+  <key>ThrottleInterval</key>
+  <integer>60</integer>
+
+  <!-- Light priority: the Mac mini also runs other services. -->
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>Nice</key>
+  <integer>10</integer>
+
+  <!-- Time the daemon has to stop ffmpeg and close files on SIGTERM. -->
+  <key>ExitTimeOut</key>
+  <integer>30</integer>
+
+  <key>StandardOutPath</key>
+  <string>__RBL_HOME__/logs/daemon.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>__RBL_HOME__/logs/daemon.err.log</string>
+</dict>
+</plist>
