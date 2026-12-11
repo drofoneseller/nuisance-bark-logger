@@ -565,3 +565,8 @@ for setting the tool up with an AI assistant, and three documents: `docs/OUR-STO
 `docs/CHECK-YOUR-RULES.md` (the county rule this was built for, and how to find your own) and `docs/HARDWARE.md` (the
 camera used, what another must have, and why the logger runs on a second computer). The original design documents
 moved to `docs/history/`; the Ring spike scripts were removed from the tree.
+
+## 2026-12-11: camera listing added
+
+`docs/HARDWARE.md` now names the Amazon listing the camera came from (brand LVQ, ASIN B0HJ873C4H), with a
+warning that the listing's wording does not match what the camera reports. Documentation only.

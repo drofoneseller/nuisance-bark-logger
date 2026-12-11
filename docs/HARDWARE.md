@@ -6,13 +6,20 @@ we kept the logger off the computer we use every day.
 
 ## The camera we bought
 
-We bought it on Amazon in November 2026. It is one of the many inexpensive unbranded PoE "pod" cameras: a small
-outdoor pan-and-tilt dome with a built-in microphone. Sellers list this hardware under many brand names and
-change their listings often, so the listing we used may not exist when you read this. What identifies the camera
-is what it reports about itself:
+We bought it on Amazon in November 2026. The listing was:
+
+> LVQ 4MP PoE Security Camera Wired IP Bullet Camera with Microphone/Audio
+
+sold under the brand LVQ, Amazon item number (ASIN) `B0HJ873C4H`, at <https://www.amazon.com/dp/B0HJ873C4H>.
+
+It is one of the many inexpensive PoE cameras with a built-in microphone. Sellers list this hardware under many
+brand names and change their listings often, so that listing may be gone or may describe a different unit when
+you read this. Do not rely on the listing's wording either: ours is sold as 4 MP, and the camera we received
+streams a larger picture than that. What identifies the camera is what it reports about itself:
 
 | | |
 |---|---|
+| Brand and listing | LVQ, Amazon ASIN `B0HJ873C4H` |
 | Model it reports over ONVIF | `H4-50POD-V2` |
 | Phone app it is sold with | HiEasy (we never installed it) |
 | Power and network | One Ethernet cable, PoE |
